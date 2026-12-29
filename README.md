@@ -52,16 +52,20 @@ This project develops and compares Logistic Regression and Random Forest classif
 
 ## Dataset
 
-The project uses the Bank Customer Churn Prediction dataset.
+- **Dataset:** Bank Customer Churn Dataset
+- **Author:** Gaurav Topre
+- **Source:** Kaggle
+- **Records:** 10,000
+- **Features:** 11 input features and 1 target variable
+- **Target Variable:** Churn (0 = Retained, 1 = Churned)
 
-- Reported dataset size: 10,000 customer records
-- Target variable: churn
-- Task: Binary classification
-- Dataset filename: Bank Customer Churn Prediction.csv
+[Download Dataset from Kaggle](https://www.kaggle.com/datasets/gauravtopre/bank-customer-churn-dataset)
 
-The target variable represents whether a customer has churned or remained with the bank.
+### Dataset Setup
 
-The original dataset source and redistribution permissions are pending verification. The dataset is not redistributed in this repository.
+Download the dataset from Kaggle and place the CSV file in the same directory as the Jupyter Notebook.
+
+Ensure the filename is `Bank Customer Churn Prediction.csv`.
 
 ## Project Workflow
 
