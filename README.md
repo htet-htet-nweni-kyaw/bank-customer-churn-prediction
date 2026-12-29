@@ -168,6 +168,33 @@ Visualisation techniques include:
 - Model performance comparisons
 - ROC curve analysis
 - Feature importance ranking
+## Project Visualisations
+
+### 1. Customer Churn Distribution
+
+![Class Distribution](images/class_distribution.png)
+
+### 2. Feature Correlation Analysis
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 3. Confusion Matrix
+
+![Confusion Matrix](images/confusion_matrix.png)
+
+### 4. Model Performance Comparison
+
+![Model Comparison](images/model_comparison.png)
+
+### 5. ROC Curve Analysis
+
+![ROC Curves](images/roc_curves.png)
+
+### 6. Random Forest Feature Importance
+
+![Feature Importance](images/feature_importance.png)
+
+
 
 ## Key Findings
 
